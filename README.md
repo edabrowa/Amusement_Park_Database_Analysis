@@ -20,8 +20,8 @@ Mój wkład w projekt obejmował:
 | 7 | `analiza.py` | Plik, w którym zawarta jest cała analiza danych, wykonujący obliczenia m.in. rentowności i bezpieczeństwa parku. Skrypt łączy się z bazą danych i za pomocą zapytań SQL oraz biblioteki Pandas przetwarza surowe rekordy w konkretne informacje. |
 | 8 | `Raport.Rmd` | Plik zawierający kod do generowania końcowego raportu. |
 | 9 | `Raport.pdf` | Raport zawierający wyniki analizy oraz tabele. |
-| 10 | **[Wykaz imion męskich 2024](https://github.com/edabrowa/Amusement_Park_Database_Analysis/blob/main/3_-_Wykaz_imion_męskich_nadanych_dzieciom_urodzonym_w_2024_r._wg_pola_imię_pierwsze__statystyka_ogólna_dla_całej_Polski.csv)** | Plik z wykazem imion nadanych dzieciom (płeć męska) w roku 2024. |
-| 11 | **[Wykaz imion żeńskich 2024](https://github.com/edabrowa/Amusement_Park_Database_Analysis/blob/main/3_-_Wykaz_imion_żeńskich_nadanych_dzieciom_urodzonym_w_2024_r._wg_pola_imię_pierwsze__statystyka_ogólna_dla_całej_Polski.csv)** | Plik z wykazem imion nadanych dzieciom (płeć żeńska) w roku 2024. |
+| 10 | [`Wykaz imion męskich 2024`](https://github.com/edabrowa/Amusement_Park_Database_Analysis/blob/main/3_-_Wykaz_imion_męskich_nadanych_dzieciom_urodzonym_w_2024_r._wg_pola_imię_pierwsze__statystyka_ogólna_dla_całej_Polski.csv) | Plik z wykazem imion nadanych dzieciom (płeć męska) w roku 2024. |
+| 11 | [`Wykaz imion żeńskich 2024`](https://github.com/edabrowa/Amusement_Park_Database_Analysis/blob/main/3_-_Wykaz_imion_żeńskich_nadanych_dzieciom_urodzonym_w_2024_r._wg_pola_imię_pierwsze__statystyka_ogólna_dla_całej_Polski.csv) | Plik z wykazem imion nadanych dzieciom (płeć żeńska) w roku 2024. |
 | 12 | `nazwiska_męskie-osoby_żyjące.csv` | Plik z wykazem nazwisk w rodzaju męskim osób żyjących na dzień 22.01.2025. |
 | 13 | `nazwiska_żeńskie-osoby_żyjące_efby1gw.csv` | Plik z wykazem nazwisk w rodzaju żeńskim osób żyjących na dzień 22.01.2025. |
 | 14 | `wyniki_analiza/` | Folder z plikami wygenerowanymi przez skrypt "analiza.py" na potrzeby wyciągnięcia wniosków i sporządzenia raportu. |
